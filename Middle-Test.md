@@ -10,4 +10,4 @@
 - 탐색이 끝난 후 1초동안 경로 또는 비용 값을 보여주고 다시 초기화된다.
 
 
-⁂ Dijkstra는 인접리스트 Priority Queue를 사용하여 구현하였다.
+⁂ Dijkstra는 Priority Queue를 사용한 인접리스트방식으로 구현하였다.
