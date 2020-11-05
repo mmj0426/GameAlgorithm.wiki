@@ -1,7 +1,10 @@
 실행 화면(.gif)
 ===============
 
-![20181156_문민지_10주차](https://user-images.githubusercontent.com/52391149/98281106-a9b03e80-1fdf-11eb-87c6-92e8dfd28383.gif)
+![20181156_문민지_10주차](https://user-images.githubusercontent.com/52391149/98281106-a9b03e80-1fdf-11eb-87c6-92e8dfd28383.gif)  
+  
+
+https://youtu.be/kfhjvtjbj14
 
 
 변경 사항
